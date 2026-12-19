@@ -6,17 +6,17 @@
   ],
   [
     "STABLE",
+    "DUMP_HUGE",
+    "STABLE"
+  ],
+  [
+    "STABLE",
     "DUMP_SMALL",
     "DUMP_SMALL"
   ],
   [
     "PUMP_HUGE",
     "STABLE",
-    "STABLE"
-  ],
-  [
-    "STABLE",
-    "DUMP_HUGE",
     "STABLE"
   ],
   [
